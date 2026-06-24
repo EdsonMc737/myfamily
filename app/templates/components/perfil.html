@@ -1,0 +1,55 @@
+<div class="profile-banner">
+
+    <div class="profile-cover">
+
+        {% if pessoa.cover %}
+        <img
+        
+            src="{{ pessoa.cover }}"
+            alt="{{ pessoa.nome }}"
+        >
+        {% endif %}
+
+    </div>
+
+    <div class="profile-content">
+
+        <div class="profile-avatar">
+
+            {% if pessoa.avatar %}
+            <img
+                src="{{ pessoa.avatar }}"
+                alt="{{ pessoa.nome }}"
+            >
+            {% endif %}
+
+        </div>
+        
+        <div class="profile-info">
+
+            <h1>{{ pessoa.nome.split()[0] }}</h1>
+
+
+            <div class="profile-meta">
+
+                {% if pessoa.idade %}
+                <span>{{ pessoa.idade }} anos</span>
+                {% endif %}
+
+                {% if pessoa.data_nasc %}
+                <span>•</span>
+                <span>{{ pessoa.data_nasc }}</span>
+                {% endif %}
+
+                {% if pessoa.signo %}
+                <span>•</span>
+                <span>{{ pessoa.signo }}</span>
+                {% endif %}
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

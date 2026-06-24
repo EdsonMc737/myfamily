@@ -1,0 +1,28 @@
+<section class="profile-photos">
+
+    <div class="section-header">
+        <h2>📸 Memórias da Família</h2>
+        <a href="#">Ver álbum completo</a>
+    </div>
+
+    {% if pessoa.gallery %}
+
+    <div class="photo-mosaic">
+
+        {% for foto in pessoa.gallery[:14] %}
+
+        <div class="photo-item">
+            <img src="{{ foto }}" alt="">
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+    {% else %}
+
+    <p>Nenhuma foto encontrada.</p>
+
+    {% endif %}
+
+</section>

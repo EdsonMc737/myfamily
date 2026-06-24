@@ -1,0 +1,20 @@
+<nav class="navbar">
+
+    <div class="navbar-brand">
+        <a href="{{ url_for('home.home_index') }}">
+            MyFamily
+        </a>
+    </div>
+
+    <ul class="navbar-menu">
+        <li><a href="{{ url_for('home.home_index') }}">Home</a></li>
+        <li><a href="{{ url_for('home.family_dad') }}">{{ pessoas[1].nome.split()[0] }}</a></li>
+        <li><a href="{{ url_for('home.family_mom') }}">{{ pessoas[0].nome.split()[0] }}</a></li>
+        <li><a href="{{ url_for('home.oldest_daughter') }}">{{ pessoas[4].nome.split()[0] }}</a></li>
+        <li><a href="{{ url_for('home.middle_son') }}">{{ pessoas[3].nome.split()[0] }}</a></li>
+        <li><a href="{{ url_for('home.youngest_child') }}">{{ pessoas[2].nome.split()[0] }}</a></li>
+    </ul>
+
+</nav>
+
+ <script src="{{ url_for('static', filename='js/navmenu.js') }}"></script>

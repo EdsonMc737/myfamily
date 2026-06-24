@@ -1,0 +1,152 @@
+/* ===== GALERIA ===== */
+
+.profile-photos{
+    background:#fff;
+    border-radius:20px;
+    padding:25px;
+    margin-top:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.section-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:15px;
+    margin-bottom:20px;
+}
+
+.section-header h2{
+    margin:0;
+    font-size:1.4rem;
+    color:#222;
+}
+
+.section-header a{
+    text-decoration:none;
+    color:#4f46e5;
+    font-weight:600;
+}
+
+/* ===== GRID ===== */
+
+.photo-mosaic{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:12px;
+}
+
+.photo-item{
+    position:relative;
+    overflow:hidden;
+    border-radius:16px;
+    aspect-ratio:1/1;
+    cursor:pointer;
+}
+
+.photo-item img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:.4s;
+    display:block;
+}
+
+.photo-item:hover img{
+    transform:scale(1.08);
+}
+
+/* ===== FOTO COM CONTADOR ===== */
+
+.more-photos .overlay{
+    position:absolute;
+    inset:0;
+
+    background:rgba(0,0,0,.55);
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    backdrop-filter:blur(2px);
+}
+
+.more-photos span{
+    color:#fff;
+    font-size:2rem;
+    font-weight:700;
+}
+
+/* ===== TABLET ===== */
+
+@media (max-width: 1024px){
+
+    .profile-photos{
+        padding:20px;
+    }
+
+    .photo-mosaic{
+        grid-template-columns:repeat(3,1fr);
+        gap:10px;
+    }
+}
+
+/* ===== CELULAR ===== */
+
+@media (max-width: 768px){
+
+    .profile-photos{
+        padding:18px;
+        border-radius:16px;
+    }
+
+    .section-header{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:8px;
+    }
+
+    .section-header h2{
+        font-size:1.2rem;
+    }
+
+    .photo-mosaic{
+        grid-template-columns:repeat(2,1fr);
+        gap:8px;
+    }
+
+    .more-photos span{
+        font-size:1.6rem;
+    }
+}
+
+/* ===== CELULARES PEQUENOS ===== */
+
+@media (max-width: 480px){
+
+    .profile-photos{
+        padding:15px;
+        margin-top:15px;
+    }
+
+    .section-header h2{
+        font-size:1.1rem;
+    }
+
+    .section-header a{
+        font-size:.9rem;
+    }
+
+    .photo-mosaic{
+        grid-template-columns:1fr;
+        gap:10px;
+    }
+
+    .photo-item{
+        aspect-ratio:16/12;
+    }
+
+    .more-photos span{
+        font-size:1.4rem;
+    }
+}
